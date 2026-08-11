@@ -1,0 +1,22 @@
+{
+  "cycle": "US06",
+  "model_name": "TCN_EMS_US06",
+  "epochs_trained": 14,
+  "final_train_loss": 0.014890344813466072,
+  "final_val_loss": 0.0011965390294790268,
+  "samples": {
+    "train": 7009993,
+    "val": 1502141,
+    "test": 1502142
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 19.68141724608401,
+      "R2": 0.9630905985832214
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 12.383837078077505,
+      "R2": 0.9552156925201416
+    }
+  }
+}

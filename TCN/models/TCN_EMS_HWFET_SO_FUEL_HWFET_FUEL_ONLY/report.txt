@@ -1,0 +1,20 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY
+============================================================
+
+Familia              : TCN
+Ciclo                : HWFET
+Epocas entrenadas    : 12
+Train samples        : 8,936,328
+Val samples          : 1,914,927
+Test samples         : 1,914,928
+Tiempo entrenamiento : 4916.70 s
+Train loss final     : 1.433095e-02
+Val loss final       : 1.507302e-03
+
+Metricas en Test:
+  Fuel_Cell_Output_Current_A:
+    RMSE = 11.5373
+    R2   = 0.7594
+
+============================================================

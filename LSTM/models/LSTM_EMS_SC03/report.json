@@ -1,0 +1,22 @@
+{
+  "model_name": "LSTM_EMS_SC03",
+  "cycle": "SC03",
+  "epochs_trained": 6,
+  "final_train_loss": 0.0002577389241196215,
+  "final_val_loss": 0.015467525459825993,
+  "samples": {
+    "train": 7014218,
+    "val": 1503046,
+    "test": 1503048
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 4.003728082926177,
+      "R2": 0.9850850105285645
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 0.4878904991668954,
+      "R2": 0.9825488328933716
+    }
+  }
+}

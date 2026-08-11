@@ -1,0 +1,16 @@
+{
+  "model_name": "GRU_EMS_HWFET",
+  "epochs_trained": 6,
+  "final_train_loss": 0.00010543954704189673,
+  "final_val_loss": 0.005558893084526062,
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 11.592159357485384,
+      "R2": 0.8314895629882812
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 10.014443457266562,
+      "R2": 0.8187412619590759
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model_name": "LINEAR_EMS_US06",
+  "family": "LINEAR",
+  "cycle": "US06",
+  "window_size": 20,
+  "input_cols": [
+    "Pedal_position",
+    "Car_Speed",
+    "Motor_Speed",
+    "FC_Current_A",
+    "FC_Voltage_V",
+    "Batt_SOC",
+    "Batt_Current_A",
+    "Batt_Voltage_V"
+  ],
+  "output_names": [
+    "Motor_Torque_Nm",
+    "Fuel_Cell_Output_Current_A"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model_name": "TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY",
+  "family": "TCN",
+  "cycle": "HWFET",
+  "window_size": 20,
+  "batch_size": 256,
+  "experiment_tag": "HWFET_FUEL_ONLY",
+  "output_mode": "single_output",
+  "output_names_override": [
+    "Fuel_Cell_Output_Current_A"
+  ]
+}

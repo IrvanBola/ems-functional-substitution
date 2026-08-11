@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - TCN_EMS_HWFET
+============================================================
+
+Ciclo                : HWFET
+Epocas entrenadas    : 7
+Train samples        : 8,936,328
+Val samples          : 1,914,927
+Test samples         : 1,914,928
+Train loss final     : 2.063162e-02
+Val loss final       : 4.289937e-03
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 18.1192
+    R2   = 0.5883
+  Fuel_Cell_Output_Current_A:
+    RMSE = 35.9587
+    R2   = -1.3370
+
+============================================================

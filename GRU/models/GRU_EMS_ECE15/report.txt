@@ -1,0 +1,17 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - GRU_EMS_ECE15
+============================================================
+
+Epocas entrenadas  : 6
+Train loss final     : 1.085913e-04
+Val loss final       : 5.270824e-03
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 3.1558
+    R2   = 0.9917
+  Fuel_Cell_Output_Current_A:
+    RMSE = 0.6708
+    R2   = 0.9964
+
+============================================================

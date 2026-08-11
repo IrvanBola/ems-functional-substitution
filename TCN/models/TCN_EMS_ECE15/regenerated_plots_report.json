@@ -1,0 +1,16 @@
+{
+  "model_name": "TCN_EMS_ECE15",
+  "cycle_name": "ECE15",
+  "window_size": 20,
+  "output_dir": "C:\\Users\\Irvan\\Desktop\\EMS\\TCN\\models\\TCN_EMS_ECE15",
+  "generated_files": [
+    "01_dispersion_real_vs_predicho.png",
+    "02_serie_temporal_real_vs_predicho.png",
+    "03_histograma_error_porcentual.png",
+    "04_segmento_mas_dificil.png",
+    "05_tablero_resumen_sustitucion.png",
+    "06_perfil_error_segmento_critico.png",
+    "evaluation_summary_clear.txt",
+    "descripcion_graficas.txt"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "cycle": "SC03",
+  "model_name": "TCN_EMS_SC03",
+  "epochs_trained": 6,
+  "final_train_loss": 0.02176058106124401,
+  "final_val_loss": 0.002010265365242958,
+  "samples": {
+    "train": 7014218,
+    "val": 1503046,
+    "test": 1503048
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 2.072164261592276,
+      "R2": 0.9960047602653503
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 1.5310400215514168,
+      "R2": 0.8281487822532654
+    }
+  }
+}

@@ -1,0 +1,23 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LSTM_EMS_SC03
+============================================================
+
+Ciclo              : SC03
+Epocas entrenadas  : 6
+Train loss final     : 2.577389e-04
+Val loss final       : 1.546753e-02
+
+Muestras:
+  Train : 7,014,218
+  Val   : 1,503,046
+  Test  : 1,503,048
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 4.0037
+    R2   = 0.9851
+  Fuel_Cell_Output_Current_A:
+    RMSE = 0.4879
+    R2   = 0.9825
+
+============================================================

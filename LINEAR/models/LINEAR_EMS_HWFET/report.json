@@ -1,0 +1,23 @@
+{
+  "family": "LINEAR",
+  "cycle": "HWFET",
+  "model_name": "LINEAR_EMS_HWFET",
+  "window_size": 20,
+  "experiment_tag": null,
+  "train_time_sec": 2651.340946674347,
+  "samples": {
+    "train": 8936328,
+    "val": 1914927,
+    "test": 1914928
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 24.667652969574217,
+      "R2": 0.23694854974746704
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 20.125655074742287,
+      "R2": 0.26794368028640747
+    }
+  }
+}

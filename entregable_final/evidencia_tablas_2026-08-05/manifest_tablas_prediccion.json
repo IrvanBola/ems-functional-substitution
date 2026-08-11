@@ -1,0 +1,48 @@
+{
+  "date": "2026-08-05",
+  "validation_day": "2026-08-05",
+  "samples": 50,
+  "seed": 42,
+  "compact_all_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/tabla_compacta_todos_los_ciclos.csv",
+  "detailed_all_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/tabla_detallada_todos_los_ciclos.csv",
+  "compact_all_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/tabla_compacta_todos_los_ciclos.html",
+  "detailed_all_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/tabla_detallada_todos_los_ciclos.html",
+  "cycles": [
+    {
+      "cycle": "ECE15",
+      "model_name": "TCN_EMS_ECE15",
+      "source_json": null,
+      "compact_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/ECE15_tabla_compacta.csv",
+      "detailed_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/ECE15_tabla_detallada.csv",
+      "compact_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/ECE15_tabla_compacta.html",
+      "detailed_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/ECE15_tabla_detallada.html"
+    },
+    {
+      "cycle": "SC03",
+      "model_name": "TCN_EMS_SC03",
+      "source_json": null,
+      "compact_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/SC03_tabla_compacta.csv",
+      "detailed_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/SC03_tabla_detallada.csv",
+      "compact_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/SC03_tabla_compacta.html",
+      "detailed_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/SC03_tabla_detallada.html"
+    },
+    {
+      "cycle": "US06",
+      "model_name": "TCN_EMS_US06_US06_FW15",
+      "source_json": null,
+      "compact_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/US06_tabla_compacta.csv",
+      "detailed_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/US06_tabla_detallada.csv",
+      "compact_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/US06_tabla_compacta.html",
+      "detailed_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/US06_tabla_detallada.html"
+    },
+    {
+      "cycle": "HWFET",
+      "model_name": "HYBRID[TCN_EMS_HWFET_HWFET_K5:torque+TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY:fuel]",
+      "source_json": null,
+      "compact_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/HWFET_tabla_compacta.csv",
+      "detailed_csv": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/HWFET_tabla_detallada.csv",
+      "compact_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/HWFET_tabla_compacta.html",
+      "detailed_html": "/mnt/c/Users/Irvan/Desktop/EMS/entregable_final/evidencia_tablas_2026-08-05/HWFET_tabla_detallada.html"
+    }
+  ]
+}

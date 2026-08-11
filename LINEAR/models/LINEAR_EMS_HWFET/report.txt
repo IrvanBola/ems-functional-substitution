@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LINEAR_EMS_HWFET
+============================================================
+
+Familia              : LINEAR
+Ciclo                : HWFET
+Window size          : 20
+Train samples        : 8,936,328
+Val samples          : 1,914,927
+Test samples         : 1,914,928
+Tiempo entrenamiento : 2651.34 s
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 24.6677
+    R2   = 0.2369
+  Fuel_Cell_Output_Current_A:
+    RMSE = 20.1257
+    R2   = 0.2679
+
+============================================================

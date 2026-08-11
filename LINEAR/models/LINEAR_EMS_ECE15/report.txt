@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LINEAR_EMS_ECE15
+============================================================
+
+Familia              : LINEAR
+Ciclo                : ECE15
+Window size          : 20
+Train samples        : 9,120,274
+Val samples          : 1,954,344
+Test samples         : 1,954,346
+Tiempo entrenamiento : 4893.19 s
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 1.9519
+    R2   = 0.9968
+  Fuel_Cell_Output_Current_A:
+    RMSE = 2.5805
+    R2   = 0.9465
+
+============================================================

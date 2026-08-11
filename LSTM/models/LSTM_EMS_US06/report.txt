@@ -1,0 +1,23 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LSTM_EMS_US06
+============================================================
+
+Ciclo              : US06
+Epocas entrenadas  : 6
+Train loss final     : 1.781101e-04
+Val loss final       : 2.159380e-02
+
+Muestras:
+  Train : 7,009,993
+  Val   : 1,502,141
+  Test  : 1,502,142
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 20.0759
+    R2   = 0.9616
+  Fuel_Cell_Output_Current_A:
+    RMSE = 14.0972
+    R2   = 0.9420
+
+============================================================

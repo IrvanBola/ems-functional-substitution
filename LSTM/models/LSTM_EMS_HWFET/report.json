@@ -1,0 +1,22 @@
+{
+  "model_name": "LSTM_EMS_HWFET",
+  "cycle": "HWFET",
+  "epochs_trained": 9,
+  "final_train_loss": 8.901733963284642e-05,
+  "final_val_loss": 0.0016999446088448167,
+  "samples": {
+    "train": 8936328,
+    "val": 1914927,
+    "test": 1914928
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 16.787183795828348,
+      "R2": 0.6466103196144104
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 9.913388348828441,
+      "R2": 0.8223809599876404
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "cycle": "HWFET",
+  "model_name": "TCN_EMS_HWFET",
+  "epochs_trained": 7,
+  "final_train_loss": 0.020631616935133934,
+  "final_val_loss": 0.004289936739951372,
+  "samples": {
+    "train": 8936328,
+    "val": 1914927,
+    "test": 1914928
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 18.11924410222285,
+      "R2": 0.5883023738861084
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 35.95866394480352,
+      "R2": -1.336965799331665
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model_name": "GRU_EMS_ECE15",
+  "epochs_trained": 6,
+  "final_train_loss": 0.00010859134636120871,
+  "final_val_loss": 0.005270823836326599,
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 3.15576288977862,
+      "R2": 0.9917312264442444
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 0.6707820430442588,
+      "R2": 0.996385395526886
+    }
+  }
+}

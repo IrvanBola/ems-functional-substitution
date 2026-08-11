@@ -1,0 +1,22 @@
+{
+  "model_name": "LSTM_EMS_ECE15",
+  "cycle": "ECE15",
+  "epochs_trained": 11,
+  "final_train_loss": 0.00013833427510689944,
+  "final_val_loss": 0.01237573940306902,
+  "samples": {
+    "train": 9120274,
+    "val": 1954344,
+    "test": 1954346
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 3.1711491097117133,
+      "R2": 0.991650402545929
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 1.9065744092713452,
+      "R2": 0.9707983136177063
+    }
+  }
+}

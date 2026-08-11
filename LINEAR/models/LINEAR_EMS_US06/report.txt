@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LINEAR_EMS_US06
+============================================================
+
+Familia              : LINEAR
+Ciclo                : US06
+Window size          : 20
+Train samples        : 7,009,993
+Val samples          : 1,502,141
+Test samples         : 1,502,142
+Tiempo entrenamiento : 3047.71 s
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 3.8824
+    R2   = 0.9986
+  Fuel_Cell_Output_Current_A:
+    RMSE = 16.3946
+    R2   = 0.9215
+
+============================================================

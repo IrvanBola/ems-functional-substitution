@@ -1,0 +1,17 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - GRU_EMS_HWFET
+============================================================
+
+Epocas entrenadas  : 6
+Train loss final     : 1.054395e-04
+Val loss final       : 5.558893e-03
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 11.5922
+    R2   = 0.8315
+  Fuel_Cell_Output_Current_A:
+    RMSE = 10.0144
+    R2   = 0.8187
+
+============================================================

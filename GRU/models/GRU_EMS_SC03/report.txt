@@ -1,0 +1,17 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - GRU_EMS_SC03
+============================================================
+
+Epocas entrenadas  : 6
+Train loss final     : 2.879429e-04
+Val loss final       : 8.984796e-03
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 5.2233
+    R2   = 0.9746
+  Fuel_Cell_Output_Current_A:
+    RMSE = 0.6816
+    R2   = 0.9659
+
+============================================================

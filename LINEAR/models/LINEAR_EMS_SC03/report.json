@@ -1,0 +1,23 @@
+{
+  "family": "LINEAR",
+  "cycle": "SC03",
+  "model_name": "LINEAR_EMS_SC03",
+  "window_size": 20,
+  "experiment_tag": null,
+  "train_time_sec": 1595.3921964168549,
+  "samples": {
+    "train": 7014218,
+    "val": 1503046,
+    "test": 1503048
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 1.4815772745280447,
+      "R2": 0.9979575872421265
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 3.15411984918301,
+      "R2": 0.2706491947174072
+    }
+  }
+}

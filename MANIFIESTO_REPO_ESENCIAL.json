@@ -1,0 +1,219 @@
+{
+  "prepared_on": "2026-08-10",
+  "dest_root": "C:\\Users\\Irvan\\Desktop\\EMS\\repo_git_esencial_2026-08-10",
+  "purpose": "paquete esencial para repositorio",
+  "best_models": {
+    "ECE15": "TCN_EMS_ECE15",
+    "SC03": "TCN_EMS_SC03",
+    "US06": "TCN_EMS_US06_US06_FW15",
+    "HWFET_hybrid_torque": "TCN_EMS_HWFET_HWFET_K5",
+    "HWFET_hybrid_fuel": "TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY"
+  },
+  "included_items": [
+    {
+      "type": "file",
+      "source": "activate_ems_wsl.sh",
+      "dest": "activate_ems_wsl.sh"
+    },
+    {
+      "type": "file",
+      "source": "WSL_GPU_SETUP.txt",
+      "dest": "WSL_GPU_SETUP.txt"
+    },
+    {
+      "type": "file",
+      "source": "src\\ems_core.py",
+      "dest": "src\\ems_core.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\train_ems.py",
+      "dest": "src\\train_ems.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\validate_model_outputs.py",
+      "dest": "src\\validate_model_outputs.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\compare_two_models.py",
+      "dest": "src\\compare_two_models.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\compare_hybrid_model.py",
+      "dest": "src\\compare_hybrid_model.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\extract_20_steps.py",
+      "dest": "src\\extract_20_steps.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\results_paths.py",
+      "dest": "src\\results_paths.py"
+    },
+    {
+      "type": "file",
+      "source": "src\\train_single_output_model.py",
+      "dest": "src\\train_single_output_model.py"
+    },
+    {
+      "type": "file",
+      "source": "entregable_final\\demo_final.py",
+      "dest": "entregable_final\\demo_final.py"
+    },
+    {
+      "type": "file",
+      "source": "entregable_final\\generate_final_report_validation.py",
+      "dest": "entregable_final\\generate_final_report_validation.py"
+    },
+    {
+      "type": "file",
+      "source": "entregable_final\\generate_prediction_evidence_tables.py",
+      "dest": "entregable_final\\generate_prediction_evidence_tables.py"
+    },
+    {
+      "type": "file",
+      "source": "entregable_final\\tabla_maestra_mejores_modelos_2026-08-04.txt",
+      "dest": "entregable_final\\tabla_maestra_mejores_modelos_2026-08-04.txt"
+    },
+    {
+      "type": "file",
+      "source": "entregable_final\\validacion_final_reporte_2026-08-05.json",
+      "dest": "entregable_final\\validacion_final_reporte_2026-08-05.json"
+    },
+    {
+      "type": "dir",
+      "source": "entregable_final\\evidencia_tablas_2026-08-05",
+      "dest": "entregable_final\\evidencia_tablas_2026-08-05"
+    },
+    {
+      "type": "dir",
+      "source": "Entradas\\validaciones\\2026-08-03",
+      "dest": "Entradas\\validaciones\\2026-08-03"
+    },
+    {
+      "type": "dir",
+      "source": "Entradas\\validaciones\\2026-08-04",
+      "dest": "Entradas\\validaciones\\2026-08-04"
+    },
+    {
+      "type": "file",
+      "source": "Entradas y Salidas\\DATA_CycleECE15_EMS.csv",
+      "dest": "Entradas y Salidas\\DATA_CycleECE15_EMS.csv"
+    },
+    {
+      "type": "file",
+      "source": "Entradas y Salidas\\DATA_CycleSC03_EMS.csv",
+      "dest": "Entradas y Salidas\\DATA_CycleSC03_EMS.csv"
+    },
+    {
+      "type": "file",
+      "source": "Entradas y Salidas\\DATA_CycleUS06_EMS.csv",
+      "dest": "Entradas y Salidas\\DATA_CycleUS06_EMS.csv"
+    },
+    {
+      "type": "file",
+      "source": "Entradas y Salidas\\DATA_CycleHWFET_EMS.csv",
+      "dest": "Entradas y Salidas\\DATA_CycleHWFET_EMS.csv"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_ECE15",
+      "dest": "TCN\\models\\TCN_EMS_ECE15"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_SC03",
+      "dest": "TCN\\models\\TCN_EMS_SC03"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_US06",
+      "dest": "TCN\\models\\TCN_EMS_US06"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_US06_US06_FW15",
+      "dest": "TCN\\models\\TCN_EMS_US06_US06_FW15"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_HWFET",
+      "dest": "TCN\\models\\TCN_EMS_HWFET"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_HWFET_HWFET_K5",
+      "dest": "TCN\\models\\TCN_EMS_HWFET_HWFET_K5"
+    },
+    {
+      "type": "dir",
+      "source": "TCN\\models\\TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY",
+      "dest": "TCN\\models\\TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY"
+    },
+    {
+      "type": "dir",
+      "source": "GRU\\models\\GRU_EMS_ECE15",
+      "dest": "GRU\\models\\GRU_EMS_ECE15"
+    },
+    {
+      "type": "dir",
+      "source": "GRU\\models\\GRU_EMS_SC03",
+      "dest": "GRU\\models\\GRU_EMS_SC03"
+    },
+    {
+      "type": "dir",
+      "source": "GRU\\models\\GRU_EMS_US06",
+      "dest": "GRU\\models\\GRU_EMS_US06"
+    },
+    {
+      "type": "dir",
+      "source": "GRU\\models\\GRU_EMS_HWFET",
+      "dest": "GRU\\models\\GRU_EMS_HWFET"
+    },
+    {
+      "type": "dir",
+      "source": "LSTM\\models\\LSTM_EMS_ECE15",
+      "dest": "LSTM\\models\\LSTM_EMS_ECE15"
+    },
+    {
+      "type": "dir",
+      "source": "LSTM\\models\\LSTM_EMS_SC03",
+      "dest": "LSTM\\models\\LSTM_EMS_SC03"
+    },
+    {
+      "type": "dir",
+      "source": "LSTM\\models\\LSTM_EMS_US06",
+      "dest": "LSTM\\models\\LSTM_EMS_US06"
+    },
+    {
+      "type": "dir",
+      "source": "LSTM\\models\\LSTM_EMS_HWFET",
+      "dest": "LSTM\\models\\LSTM_EMS_HWFET"
+    },
+    {
+      "type": "dir",
+      "source": "LINEAR\\models\\LINEAR_EMS_ECE15",
+      "dest": "LINEAR\\models\\LINEAR_EMS_ECE15"
+    },
+    {
+      "type": "dir",
+      "source": "LINEAR\\models\\LINEAR_EMS_SC03",
+      "dest": "LINEAR\\models\\LINEAR_EMS_SC03"
+    },
+    {
+      "type": "dir",
+      "source": "LINEAR\\models\\LINEAR_EMS_US06",
+      "dest": "LINEAR\\models\\LINEAR_EMS_US06"
+    },
+    {
+      "type": "dir",
+      "source": "LINEAR\\models\\LINEAR_EMS_HWFET",
+      "dest": "LINEAR\\models\\LINEAR_EMS_HWFET"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+DESCRIPCION DE GRAFICAS REGENERADAS
+==================================================
+
+01_dispersion_real_vs_predicho.png
+Sirve para ver que tan cerca estan las predicciones de la IA respecto a las salidas reales del EMS.
+Mientras mas pegados esten los puntos a la linea ideal, mejor es la sustitucion.
+
+02_serie_temporal_real_vs_predicho.png
+Sirve para comparar la forma de la senal real del EMS contra la predicha por la IA en un tramo de prueba.
+Ayuda a ver si el modelo sigue bien la dinamica temporal.
+
+03_histograma_error_porcentual.png
+Sirve para ver como se distribuye el error porcentual de la IA respecto al rango real de la salida.
+Ayuda a identificar si la mayoria de las predicciones tienen errores pequenos o grandes.
+
+04_segmento_mas_dificil.png
+Sirve para mostrar el tramo de prueba donde el modelo falla mas.
+Ayuda a identificar el peor caso de sustitucion del EMS.
+
+05_tablero_resumen_sustitucion.png
+Sirve para ver en una sola imagen el estado real del modelo frente a la meta de 1 por ciento.
+Ayuda a decidir rapido si el TCN ya esta listo o todavia no para sustituir al EMS.
+
+06_perfil_error_segmento_critico.png
+Sirve para ver el error porcentual en la zona mas dificil del conjunto de prueba.
+Ayuda a detectar si el problema real del modelo esta concentrado en picos o en tramos completos.
+
+evaluation_summary_clear.txt
+Resume en texto los errores principales del modelo, incluyendo RMSE, R2 y NRMSE porcentual.

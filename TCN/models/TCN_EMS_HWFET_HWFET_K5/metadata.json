@@ -1,0 +1,11 @@
+{
+  "model_name": "TCN_EMS_HWFET_HWFET_K5",
+  "family": "TCN",
+  "cycle": "HWFET",
+  "window_size": 20,
+  "experiment_tag": "HWFET_K5",
+  "config_overrides": {
+    "dropout_rate": 0.2,
+    "kernel_size": 5
+  }
+}

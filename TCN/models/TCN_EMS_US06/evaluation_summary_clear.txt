@@ -1,0 +1,16 @@
+RESUMEN DE EVALUACION CLARA
+==================================================
+Modelo      : TCN_EMS_US06
+Ciclo       : US06
+Window size : 20
+
+Motor_Torque_Nm
+  RMSE             : 19.681417
+  R2               : 0.963091
+  NRMSE % del rango: 4.328387%
+
+Fuel_Cell_Output_Current_A
+  RMSE             : 12.383837
+  R2               : 0.955216
+  NRMSE % del rango: 3.703882%
+

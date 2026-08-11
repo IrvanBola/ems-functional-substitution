@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>ECE15 - tabla compacta</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 24px;
+      background: #f6f8fb;
+      color: #1f2937;
+    }
+    h1 {
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    .subtitle {
+      margin-top: 0;
+      margin-bottom: 18px;
+      color: #475569;
+    }
+    .table-wrap {
+      background: white;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      overflow-x: auto;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      min-width: 1200px;
+      font-size: 13px;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: #0f766e;
+      color: white;
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+    }
+    td {
+      padding: 8px 12px;
+      border: 1px solid #e5e7eb;
+      white-space: nowrap;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    tr:hover td {
+      background: #ecfeff;
+    }
+  </style>
+</head>
+<body>
+  <h1>ECE15 - tabla compacta</h1>
+  <p class='subtitle'>Modelo: TCN_EMS_ECE15. Una fila por ventana evaluada.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>cycle</th><th>model_name</th><th>sample_number</th><th>window_size</th><th>start_idx</th><th>end_idx</th><th>time_start</th><th>time_end</th><th>Motor_Torque_Real</th><th>Motor_Torque_Pred</th><th>Motor_Torque_AbsErr</th><th>Motor_Torque_PctErr</th><th>Fuel_Cell_Real</th><th>Fuel_Cell_Pred</th><th>Fuel_Cell_AbsErr</th><th>Fuel_Cell_PctErr</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>1</td><td>20</td><td>10727801</td><td>10727820</td><td>642.1388</td><td>642.1399</td><td>53.8877</td><td>53.3908</td><td>0.4969</td><td>0.9221</td><td>5.1943</td><td>5.5280</td><td>0.3338</td><td>6.4254</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>2</td><td>20</td><td>1867825</td><td>1867844</td><td>111.8056</td><td>111.8067</td><td>49.1096</td><td>49.3694</td><td>0.2598</td><td>0.5290</td><td>39.0788</td><td>38.9990</td><td>0.0798</td><td>0.2042</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>3</td><td>20</td><td>419610</td><td>419629</td><td>25.1174</td><td>25.1186</td><td>63.5202</td><td>62.5984</td><td>0.9218</td><td>1.4512</td><td>30.9643</td><td>30.9494</td><td>0.0149</td><td>0.0481</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>4</td><td>20</td><td>12441152</td><td>12441171</td><td>744.8309</td><td>744.8321</td><td>0.0001</td><td>0.1754</td><td>0.1753</td><td>224786.0439</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>5</td><td>20</td><td>4614226</td><td>4614245</td><td>276.4724</td><td>276.4736</td><td>6.1372</td><td>6.0057</td><td>0.1315</td><td>2.1431</td><td>5.1943</td><td>5.2686</td><td>0.0743</td><td>1.4304</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>6</td><td>20</td><td>4108603</td><td>4108622</td><td>246.1885</td><td>246.1897</td><td>-106.5105</td><td>-106.5472</td><td>0.0367</td><td>0.0345</td><td>5.1943</td><td>5.1776</td><td>0.0167</td><td>0.3209</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>7</td><td>20</td><td>3744854</td><td>3744873</td><td>224.3797</td><td>224.3808</td><td>2.1255</td><td>1.9760</td><td>0.1496</td><td>7.0366</td><td>5.1943</td><td>5.2463</td><td>0.0520</td><td>1.0017</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>8</td><td>20</td><td>2341057</td><td>2341076</td><td>140.1901</td><td>140.1912</td><td>-17.7781</td><td>-17.6610</td><td>0.1172</td><td>0.6590</td><td>5.1943</td><td>5.2276</td><td>0.0334</td><td>0.6422</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>9</td><td>20</td><td>12355936</td><td>12355955</td><td>739.7180</td><td>739.7191</td><td>0.0014</td><td>0.1754</td><td>0.1740</td><td>12425.7478</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>10</td><td>20</td><td>1719583</td><td>1719602</td><td>102.9342</td><td>102.9353</td><td>51.2803</td><td>50.5710</td><td>0.7093</td><td>1.3832</td><td>11.7589</td><td>11.8129</td><td>0.0540</td><td>0.4591</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>11</td><td>20</td><td>11353133</td><td>11353152</td><td>679.6208</td><td>679.6220</td><td>6.2764</td><td>5.9571</td><td>0.3194</td><td>5.0884</td><td>5.1943</td><td>5.2684</td><td>0.0742</td><td>1.4277</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>12</td><td>20</td><td>12426342</td><td>12426361</td><td>743.9423</td><td>743.9435</td><td>0.0001</td><td>0.1754</td><td>0.1753</td><td>136003.9624</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>13</td><td>20</td><td>9149732</td><td>9149751</td><td>547.7201</td><td>547.7212</td><td>0.0003</td><td>0.1754</td><td>0.1751</td><td>68124.0059</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>14</td><td>20</td><td>1458591</td><td>1458610</td><td>87.3122</td><td>87.3133</td><td>6.2714</td><td>5.9736</td><td>0.2978</td><td>4.7487</td><td>5.1943</td><td>5.2686</td><td>0.0743</td><td>1.4310</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>15</td><td>20</td><td>9906820</td><td>9906839</td><td>592.9689</td><td>592.9700</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td></td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>16</td><td>20</td><td>7078673</td><td>7078692</td><td>423.5954</td><td>423.5966</td><td>5.8746</td><td>5.7831</td><td>0.0915</td><td>1.5582</td><td>5.1943</td><td>5.2673</td><td>0.0731</td><td>1.4067</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>17</td><td>20</td><td>533224</td><td>533243</td><td>31.9087</td><td>31.9098</td><td>5.2352</td><td>5.0067</td><td>0.2285</td><td>4.3640</td><td>5.1943</td><td>5.2640</td><td>0.0697</td><td>1.3428</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>18</td><td>20</td><td>499914</td><td>499933</td><td>29.9101</td><td>29.9112</td><td>3.0789</td><td>3.3647</td><td>0.2858</td><td>9.2814</td><td>5.1943</td><td>5.2549</td><td>0.0606</td><td>1.1666</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>19</td><td>20</td><td>1571945</td><td>1571964</td><td>94.1134</td><td>94.1146</td><td>6.2764</td><td>6.0725</td><td>0.2040</td><td>3.2495</td><td>5.1943</td><td>5.2692</td><td>0.0749</td><td>1.4418</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>20</td><td>20</td><td>3668136</td><td>3668155</td><td>219.7916</td><td>219.7927</td><td>62.7645</td><td>62.0235</td><td>0.7410</td><td>1.1805</td><td>28.9204</td><td>28.9606</td><td>0.0402</td><td>0.1390</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>21</td><td>20</td><td>3903402</td><td>3903421</td><td>233.8924</td><td>233.8936</td><td>6.2563</td><td>5.9232</td><td>0.3331</td><td>5.3245</td><td>5.1943</td><td>5.2683</td><td>0.0741</td><td>1.4259</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>22</td><td>20</td><td>8478454</td><td>8478473</td><td>507.4450</td><td>507.4462</td><td>12.8233</td><td>12.6462</td><td>0.1771</td><td>1.3813</td><td>13.9083</td><td>13.5807</td><td>0.3276</td><td>2.3552</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>23</td><td>20</td><td>10100198</td><td>10100217</td><td>604.5329</td><td>604.5341</td><td>1.8732</td><td>1.4346</td><td>0.4386</td><td>23.4156</td><td>5.1943</td><td>5.2440</td><td>0.0497</td><td>0.9568</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>24</td><td>20</td><td>445199</td><td>445218</td><td>26.6382</td><td>26.6393</td><td>57.2338</td><td>56.9137</td><td>0.3201</td><td>0.5592</td><td>34.7033</td><td>34.6370</td><td>0.0663</td><td>0.1911</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>25</td><td>20</td><td>9416129</td><td>9416148</td><td>563.7039</td><td>563.7050</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td>559157646.3284</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>26</td><td>20</td><td>3335942</td><td>3335961</td><td>199.8830</td><td>199.8841</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td></td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>27</td><td>20</td><td>12012815</td><td>12012834</td><td>719.1309</td><td>719.1320</td><td>-43.6479</td><td>-42.5924</td><td>1.0556</td><td>2.4183</td><td>5.1943</td><td>5.2134</td><td>0.0192</td><td>0.3689</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>28</td><td>20</td><td>10903251</td><td>10903270</td><td>652.6513</td><td>652.6524</td><td>2.4650</td><td>1.6735</td><td>0.7915</td><td>32.1091</td><td>5.1943</td><td>5.2450</td><td>0.0508</td><td>0.9774</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>29</td><td>20</td><td>11766280</td><td>11766299</td><td>704.3395</td><td>704.3407</td><td>8.6484</td><td>7.7941</td><td>0.8543</td><td>9.8776</td><td>9.1917</td><td>8.7886</td><td>0.4031</td><td>4.3856</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>30</td><td>20</td><td>9142600</td><td>9142619</td><td>547.2922</td><td>547.2933</td><td>0.0003</td><td>0.1754</td><td>0.1751</td><td>53471.1776</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>31</td><td>20</td><td>7038374</td><td>7038393</td><td>421.1775</td><td>421.1786</td><td>4.7033</td><td>4.5869</td><td>0.1163</td><td>2.4738</td><td>5.1943</td><td>5.2608</td><td>0.0665</td><td>1.2810</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>32</td><td>20</td><td>3698379</td><td>3698398</td><td>221.5975</td><td>221.5986</td><td>60.1686</td><td>59.8119</td><td>0.3566</td><td>0.5927</td><td>36.5390</td><td>36.2634</td><td>0.2757</td><td>0.7544</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>33</td><td>20</td><td>7536477</td><td>7536496</td><td>451.0197</td><td>451.0208</td><td>50.1663</td><td>48.7204</td><td>1.4458</td><td>2.8821</td><td>16.2628</td><td>15.9969</td><td>0.2660</td><td>1.6354</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>34</td><td>20</td><td>9886237</td><td>9886256</td><td>591.7420</td><td>591.7432</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td></td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>35</td><td>20</td><td>4667265</td><td>4667284</td><td>279.6548</td><td>279.6559</td><td>6.2534</td><td>5.9892</td><td>0.2642</td><td>4.2248</td><td>5.1943</td><td>5.2686</td><td>0.0743</td><td>1.4305</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>36</td><td>20</td><td>109031</td><td>109050</td><td>6.5338</td><td>6.5350</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td></td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>37</td><td>20</td><td>12730675</td><td>12730694</td><td>762.2023</td><td>762.2035</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td>4635149070.5092</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>38</td><td>20</td><td>2678638</td><td>2678657</td><td>160.4447</td><td>160.4459</td><td>0.0001</td><td>0.1754</td><td>0.1753</td><td>318027.0047</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>39</td><td>20</td><td>11712835</td><td>11712854</td><td>701.1358</td><td>701.1370</td><td>56.5651</td><td>57.4272</td><td>0.8622</td><td>1.5242</td><td>61.6781</td><td>59.9172</td><td>1.7609</td><td>2.8550</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>40</td><td>20</td><td>7090293</td><td>7090312</td><td>424.2926</td><td>424.2938</td><td>6.0054</td><td>5.8167</td><td>0.1886</td><td>3.1411</td><td>5.1943</td><td>5.2676</td><td>0.0733</td><td>1.4120</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>41</td><td>20</td><td>5708456</td><td>5708475</td><td>342.0545</td><td>342.0557</td><td>0.1064</td><td>0.1754</td><td>0.0690</td><td>64.8890</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>42</td><td>20</td><td>4661907</td><td>4661926</td><td>279.3333</td><td>279.3344</td><td>6.2488</td><td>5.9527</td><td>0.2961</td><td>4.7388</td><td>5.1943</td><td>5.2685</td><td>0.0742</td><td>1.4287</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>43</td><td>20</td><td>2608513</td><td>2608532</td><td>156.2372</td><td>156.2384</td><td>0.0006</td><td>0.1754</td><td>0.1748</td><td>29411.3609</td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>44</td><td>20</td><td>3612365</td><td>3612384</td><td>216.4538</td><td>216.4549</td><td>2.3923</td><td>2.1948</td><td>0.1974</td><td>8.2520</td><td>5.1943</td><td>5.2483</td><td>0.0540</td><td>1.0402</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>45</td><td>20</td><td>12809305</td><td>12809324</td><td>766.9201</td><td>766.9213</td><td>0.0000</td><td>0.1754</td><td>0.1754</td><td></td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>46</td><td>20</td><td>5647119</td><td>5647138</td><td>338.3743</td><td>338.3755</td><td>0.8517</td><td>0.6840</td><td>0.1678</td><td>19.6953</td><td>5.1943</td><td>5.2405</td><td>0.0463</td><td>0.8909</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>47</td><td>20</td><td>1714803</td><td>1714822</td><td>102.6479</td><td>102.6490</td><td>48.5829</td><td>48.2488</td><td>0.3341</td><td>0.6877</td><td>10.2492</td><td>10.3580</td><td>0.1089</td><td>1.0623</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>48</td><td>20</td><td>1556017</td><td>1556036</td><td>93.1577</td><td>93.1589</td><td>6.2763</td><td>6.1589</td><td>0.1175</td><td>1.8715</td><td>5.1943</td><td>5.2695</td><td>0.0753</td><td>1.4491</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>49</td><td>20</td><td>6374122</td><td>6374141</td><td>381.7816</td><td>381.7828</td><td>-0.0000</td><td>0.1754</td><td>0.1754</td><td></td><td>5.1943</td><td>5.2375</td><td>0.0433</td><td>0.8328</td></tr>
+<tr><td>ECE15</td><td>TCN_EMS_ECE15</td><td>50</td><td>20</td><td>1622631</td><td>1622650</td><td>97.1365</td><td>97.1376</td><td>-179.8688</td><td>-177.8374</td><td>2.0314</td><td>1.1294</td><td>5.1943</td><td>5.1376</td><td>0.0567</td><td>1.0917</td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

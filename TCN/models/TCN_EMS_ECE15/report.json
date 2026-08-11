@@ -1,0 +1,22 @@
+{
+  "cycle": "ECE15",
+  "model_name": "TCN_EMS_ECE15",
+  "epochs_trained": 15,
+  "final_train_loss": 0.0180489681661129,
+  "final_val_loss": 0.0003365921147633344,
+  "samples": {
+    "train": 9120274,
+    "val": 1954344,
+    "test": 1954346
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 0.6860699519228538,
+      "R2": 0.9996091723442078
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 0.20465196199070781,
+      "R2": 0.9996635317802429
+    }
+  }
+}

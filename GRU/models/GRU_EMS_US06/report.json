@@ -1,0 +1,16 @@
+{
+  "model_name": "GRU_EMS_US06",
+  "epochs_trained": 6,
+  "final_train_loss": 0.00019340637663844973,
+  "final_val_loss": 0.023763785138726234,
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 14.447346289867076,
+      "R2": 0.9801115989685059
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 8.771574615782184,
+      "R2": 0.9775316715240479
+    }
+  }
+}

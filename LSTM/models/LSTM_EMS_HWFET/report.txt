@@ -1,0 +1,23 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LSTM_EMS_HWFET
+============================================================
+
+Ciclo              : HWFET
+Epocas entrenadas  : 9
+Train loss final     : 8.901734e-05
+Val loss final       : 1.699945e-03
+
+Muestras:
+  Train : 8,936,328
+  Val   : 1,914,927
+  Test  : 1,914,928
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 16.7872
+    R2   = 0.6466
+  Fuel_Cell_Output_Current_A:
+    RMSE = 9.9134
+    R2   = 0.8224
+
+============================================================

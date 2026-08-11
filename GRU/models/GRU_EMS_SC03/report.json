@@ -1,0 +1,16 @@
+{
+  "model_name": "GRU_EMS_SC03",
+  "epochs_trained": 6,
+  "final_train_loss": 0.00028794293757528067,
+  "final_val_loss": 0.008984795771539211,
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 5.223291488281849,
+      "R2": 0.9746147394180298
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 0.6816190918415055,
+      "R2": 0.9659385681152344
+    }
+  }
+}

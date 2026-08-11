@@ -1,0 +1,22 @@
+{
+  "model_name": "LSTM_EMS_US06",
+  "cycle": "US06",
+  "epochs_trained": 6,
+  "final_train_loss": 0.00017811011639423668,
+  "final_val_loss": 0.02159380167722702,
+  "samples": {
+    "train": 7009993,
+    "val": 1502141,
+    "test": 1502142
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 20.075946045433092,
+      "R2": 0.9615960121154785
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 14.097187037598916,
+      "R2": 0.9419662356376648
+    }
+  }
+}

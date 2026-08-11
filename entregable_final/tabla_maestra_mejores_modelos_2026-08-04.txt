@@ -1,0 +1,110 @@
+TABLA MAESTRA DE MEJORES MODELOS
+Fecha: 2026-08-04
+
+======================================================================
+OBJETIVO
+======================================================================
+
+Dejar en un solo archivo los mejores modelos actuales del proyecto para
+cada ciclo de manejo, tomando como referencia la evidencia validada mas
+reciente disponible hasta el 4 de agosto de 2026.
+
+======================================================================
+ACLARACION SOBRE LAS METRICAS
+======================================================================
+
+En este archivo aparecen dos tipos de metricas y no significan lo mismo:
+
+1. Metricas globales de entrenamiento
+- salen del report.txt o report.json de cada modelo
+- se calculan sobre el conjunto de test completo
+- sirven para describir el comportamiento global del modelo
+
+2. Metricas de validacion por ventanas
+- salen de comparaciones con ventanas aleatorias o dirigidas
+- se calculan solo sobre un conjunto pequeno de ventanas evaluadas
+- sirven para comparar modelos entre si en condiciones practicas iguales
+
+Regla de lectura:
+- si un valor dice solo "Torque RMSE" o "Fuel cell RMSE", se refiere al
+  reporte global del modelo
+- si un valor dice "RMSE medio validado" o "RMSE combinado medio validado",
+  se refiere a comparaciones por ventanas
+
+Esto es importante porque los numeros no deben compararse directamente
+entre ambos grupos como si fueran la misma prueba.
+
+======================================================================
+GANADORES FINALES POR CICLO
+======================================================================
+
+1. ECE15
+- Mejor modelo actual: TCN_EMS_ECE15
+- Tipo: TCN puro
+- Torque RMSE global: 0.6861
+- Fuel cell RMSE global: 0.2047
+- Estado: MUY_FUERTE
+- Lectura: es el ciclo mas solido del proyecto.
+
+2. SC03
+- Mejor modelo actual: TCN_EMS_SC03
+- Tipo: TCN puro
+- Torque RMSE global: 2.0722
+- Fuel cell RMSE global: 1.5310
+- Estado: FUERTE
+- Lectura: sustitucion convincente y estable.
+
+3. US06
+- Mejor modelo actual: TCN_EMS_US06_US06_FW15
+- Tipo: TCN puro
+- Torque RMSE global: 9.3864
+- Fuel cell RMSE global: 5.4197
+- Torque RMSE medio validado en 50 ventanas: 1.3262
+- Fuel cell RMSE medio validado en 50 ventanas: 1.2342
+- RMSE combinado medio validado en 50 ventanas: 2.5604
+- Estado: MEJORADO
+- Lectura: mejor version actual para el ciclo agresivo. Globalmente esos
+  son sus errores de test; en comparacion por 50 ventanas aleatorias
+  sigue siendo el mejor modelo validado para US06.
+
+4. HWFET
+- Mejor modelo actual:
+  HYBRID[TCN_EMS_HWFET_HWFET_K5:torque+TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY:fuel]
+- Tipo: Hibrido
+- Torque RMSE medio validado: 0.7664
+- Fuel cell RMSE medio validado: 2.9094
+- RMSE combinado medio validado: 3.6759
+- Estado: MEJOR_RESULTADO_ACTUAL
+- Lectura: el mejor resultado global de HWFET ya no es un TCN puro.
+
+======================================================================
+RESUMEN EJECUTIVO
+======================================================================
+
+- Mejor ciclo del proyecto: ECE15
+- Ciclo mas estable despues de ECE15: SC03
+- Ciclo agresivo mejorado: US06
+- Ciclo mas delicado pero ya mejorado con evidencia real: HWFET
+
+======================================================================
+LECTURA FINAL DEL PROYECTO
+======================================================================
+
+Al dia de hoy, 2026-08-04:
+
+- tres ciclos tienen como mejor opcion un modelo TCN puro
+- HWFET tiene como mejor opcion un modelo hibrido
+- por lo tanto, el mejor sistema global actual del proyecto no es
+  completamente uniforme: combina TCN puro en unos ciclos y enfoque
+  hibrido en el ciclo mas dificil
+
+======================================================================
+REFERENCIAS BASE
+======================================================================
+
+- entregable_final/resumen_oficial_tcn_2026-08-03.txt
+- entregable_final/tabla_oficial_tcn_2026-08-03.csv
+- Entradas/validaciones/2026-08-04/
+  comparacion_TCN_EMS_US06_US06_FW15_vs_TCN_EMS_US06_US06_FW13_US06.json
+- Entradas/validaciones/2026-08-03/
+  hibrido_TCN_EMS_HWFET_HWFET_K5_torque__TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY_fuel__HWFET_50.json

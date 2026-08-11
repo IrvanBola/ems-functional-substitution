@@ -1,0 +1,88 @@
+{
+  "date": "2026-08-05",
+  "samples": 50,
+  "seed": 42,
+  "rows": [
+    {
+      "cycle": "ECE15",
+      "model_name": "TCN_EMS_ECE15",
+      "type_label": "TCN puro",
+      "global_torque_rmse": 0.6860699519228538,
+      "global_fuel_rmse": 0.20465196199070781,
+      "windows_torque_rmse": 0.3607189714555241,
+      "windows_fuel_rmse": 0.1148138615619207,
+      "windows_combined_rmse": 0.4755328330174448,
+      "quality_counts": {
+        "bueno": 46,
+        "aceptable": 4
+      },
+      "overall_quality": "bueno",
+      "global_report_json": "TCN\\models\\TCN_EMS_ECE15\\report.json",
+      "validation_json": "Entradas\\validaciones\\2026-08-04\\TCN_EMS_ECE15_ECE15_batch_resumen.json",
+      "interpretation": "Ciclo mas solido del proyecto."
+    },
+    {
+      "cycle": "SC03",
+      "model_name": "TCN_EMS_SC03",
+      "type_label": "TCN puro",
+      "global_torque_rmse": 2.072164261592276,
+      "global_fuel_rmse": 1.5310400215514168,
+      "windows_torque_rmse": 0.8228399237264068,
+      "windows_fuel_rmse": 0.5201455321906276,
+      "windows_combined_rmse": 1.3429854559170344,
+      "quality_counts": {
+        "bueno": 39,
+        "aceptable": 10,
+        "malo": 1
+      },
+      "overall_quality": "bueno",
+      "global_report_json": "TCN\\models\\TCN_EMS_SC03\\report.json",
+      "validation_json": "Entradas\\validaciones\\2026-08-04\\TCN_EMS_SC03_SC03_batch_resumen.json",
+      "interpretation": "Sustitucion fuerte y estable."
+    },
+    {
+      "cycle": "US06",
+      "model_name": "TCN_EMS_US06_US06_FW15",
+      "type_label": "TCN puro",
+      "global_torque_rmse": 9.386362336528334,
+      "global_fuel_rmse": 5.41970245192099,
+      "windows_torque_rmse": 1.3261961085662726,
+      "windows_fuel_rmse": 1.2341887043037578,
+      "windows_combined_rmse": 2.5603848128700304,
+      "quality_counts": {
+        "bueno": 31,
+        "aceptable": 15,
+        "malo": 4
+      },
+      "overall_quality": "bueno",
+      "global_report_json": "TCN\\models\\TCN_EMS_US06_US06_FW15\\report.json",
+      "validation_json": "Entradas\\validaciones\\2026-08-04\\TCN_EMS_US06_US06_FW15_US06_batch_resumen.json",
+      "interpretation": "Mejor modelo actual para ciclo agresivo."
+    },
+    {
+      "cycle": "HWFET",
+      "model_name": "HYBRID[TCN_EMS_HWFET_HWFET_K5:torque+TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY:fuel]",
+      "type_label": "Hibrido",
+      "global_torque_rmse": null,
+      "global_fuel_rmse": null,
+      "windows_torque_rmse": 0.7664033118728548,
+      "windows_fuel_rmse": 2.9094497680664064,
+      "windows_combined_rmse": 3.675853079939261,
+      "quality_counts": {
+        "aceptable": 36,
+        "bueno": 9,
+        "malo": 5
+      },
+      "overall_quality": "aceptable",
+      "global_report_json": "N/A",
+      "validation_json": "Entradas\\validaciones\\2026-08-03\\hibrido_TCN_EMS_HWFET_HWFET_K5_torque__TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY_fuel__HWFET_50.json",
+      "interpretation": "Mejor resultado real actual; supera al mejor TCN puro."
+    }
+  ],
+  "outputs": {
+    "csv": "C:\\Users\\Irvan\\Desktop\\EMS\\entregable_final\\validacion_final_reporte_2026-08-05.csv",
+    "json": "C:\\Users\\Irvan\\Desktop\\EMS\\entregable_final\\validacion_final_reporte_2026-08-05.json",
+    "txt": "C:\\Users\\Irvan\\Desktop\\EMS\\entregable_final\\validacion_final_reporte_2026-08-05.txt",
+    "tex": "C:\\Users\\Irvan\\Desktop\\EMS\\entregable_final\\validacion_final_reporte_2026-08-05.tex"
+  }
+}

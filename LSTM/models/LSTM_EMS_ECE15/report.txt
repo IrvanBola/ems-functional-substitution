@@ -1,0 +1,23 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LSTM_EMS_ECE15
+============================================================
+
+Ciclo              : ECE15
+Epocas entrenadas  : 11
+Train loss final     : 1.383343e-04
+Val loss final       : 1.237574e-02
+
+Muestras:
+  Train : 9,120,274
+  Val   : 1,954,344
+  Test  : 1,954,346
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 3.1711
+    R2   = 0.9917
+  Fuel_Cell_Output_Current_A:
+    RMSE = 1.9066
+    R2   = 0.9708
+
+============================================================

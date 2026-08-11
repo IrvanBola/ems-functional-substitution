@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - TCN_EMS_SC03
+============================================================
+
+Ciclo                : SC03
+Epocas entrenadas    : 6
+Train samples        : 7,014,218
+Val samples          : 1,503,046
+Test samples         : 1,503,048
+Train loss final     : 2.176058e-02
+Val loss final       : 2.010265e-03
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 2.0722
+    R2   = 0.9960
+  Fuel_Cell_Output_Current_A:
+    RMSE = 1.5310
+    R2   = 0.8281
+
+============================================================

@@ -1,0 +1,27 @@
+{
+  "family": "TCN",
+  "cycle": "HWFET",
+  "model_name": "TCN_EMS_HWFET_SO_FUEL_HWFET_FUEL_ONLY",
+  "window_size": 20,
+  "batch_size": 256,
+  "experiment_tag": "HWFET_FUEL_ONLY",
+  "output_mode": "single_output",
+  "output_names": [
+    "Fuel_Cell_Output_Current_A"
+  ],
+  "epochs_trained": 12,
+  "final_train_loss": 0.014330950565636158,
+  "final_val_loss": 0.0015073015820235014,
+  "train_time_sec": 4916.697150230408,
+  "samples": {
+    "train": 8936328,
+    "val": 1914927,
+    "test": 1914928
+  },
+  "metrics": {
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 11.537280482955367,
+      "R2": 0.7594245076179504
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "family": "LINEAR",
+  "cycle": "ECE15",
+  "model_name": "LINEAR_EMS_ECE15",
+  "window_size": 20,
+  "experiment_tag": null,
+  "train_time_sec": 4893.186848402023,
+  "samples": {
+    "train": 9120274,
+    "val": 1954344,
+    "test": 1954346
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 1.951922908882692,
+      "R2": 0.9968366026878357
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 2.5805122189349836,
+      "R2": 0.9465052485466003
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "family": "LINEAR",
+  "cycle": "US06",
+  "model_name": "LINEAR_EMS_US06",
+  "window_size": 20,
+  "experiment_tag": null,
+  "train_time_sec": 3047.7109246253967,
+  "samples": {
+    "train": 7009993,
+    "val": 1502141,
+    "test": 1502142
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 3.8824223220629963,
+      "R2": 0.9985637664794922
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 16.3946424711798,
+      "R2": 0.9215091466903687
+    }
+  }
+}

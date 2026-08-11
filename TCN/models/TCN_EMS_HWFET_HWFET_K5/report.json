@@ -1,0 +1,30 @@
+{
+  "family": "TCN",
+  "cycle": "HWFET",
+  "model_name": "TCN_EMS_HWFET_HWFET_K5",
+  "window_size": 20,
+  "experiment_tag": "HWFET_K5",
+  "config_overrides": {
+    "dropout_rate": 0.2,
+    "kernel_size": 5
+  },
+  "epochs_trained": 20,
+  "final_train_loss": 0.01604984700679779,
+  "final_val_loss": 0.002339602680876851,
+  "train_time_sec": 84947.83213567734,
+  "samples": {
+    "train": 8936328,
+    "val": 1914927,
+    "test": 1914928
+  },
+  "metrics": {
+    "Motor_Torque_Nm": {
+      "RMSE": 3.8934716530837488,
+      "R2": 0.9809904098510742
+    },
+    "Fuel_Cell_Output_Current_A": {
+      "RMSE": 15.02606632047732,
+      "R2": 0.5919288396835327
+    }
+  }
+}

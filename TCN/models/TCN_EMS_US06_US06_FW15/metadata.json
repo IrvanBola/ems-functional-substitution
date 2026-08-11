@@ -1,0 +1,15 @@
+{
+  "model_name": "TCN_EMS_US06_US06_FW15",
+  "family": "TCN",
+  "cycle": "US06",
+  "window_size": 20,
+  "batch_size": 256,
+  "experiment_tag": "US06_FW15",
+  "config_overrides": {
+    "dropout_rate": 0.2,
+    "loss_weights": {
+      "Motor_Torque_Nm": 2.0,
+      "Fuel_Cell_Output_Current_A": 1.5
+    }
+  }
+}

@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - TCN_EMS_ECE15
+============================================================
+
+Ciclo                : ECE15
+Epocas entrenadas    : 15
+Train samples        : 9,120,274
+Val samples          : 1,954,344
+Test samples         : 1,954,346
+Train loss final     : 1.804897e-02
+Val loss final       : 3.365921e-04
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 0.6861
+    R2   = 0.9996
+  Fuel_Cell_Output_Current_A:
+    RMSE = 0.2047
+    R2   = 0.9997
+
+============================================================

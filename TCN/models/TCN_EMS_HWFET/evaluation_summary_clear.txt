@@ -1,0 +1,16 @@
+RESUMEN DE EVALUACION CLARA
+==================================================
+Modelo      : TCN_EMS_HWFET
+Ciclo       : HWFET
+Window size : 20
+
+Motor_Torque_Nm
+  RMSE             : 18.119244
+  R2               : 0.588302
+  NRMSE % del rango: 20.587062%
+
+Fuel_Cell_Output_Current_A
+  RMSE             : 35.958664
+  R2               : -1.336966
+  NRMSE % del rango: 52.159360%
+

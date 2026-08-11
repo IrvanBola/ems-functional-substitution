@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - TCN_EMS_US06
+============================================================
+
+Ciclo                : US06
+Epocas entrenadas    : 14
+Train samples        : 7,009,993
+Val samples          : 1,502,141
+Test samples         : 1,502,142
+Train loss final     : 1.489034e-02
+Val loss final       : 1.196539e-03
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 19.6814
+    R2   = 0.9631
+  Fuel_Cell_Output_Current_A:
+    RMSE = 12.3838
+    R2   = 0.9552
+
+============================================================

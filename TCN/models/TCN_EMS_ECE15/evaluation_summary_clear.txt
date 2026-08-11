@@ -1,0 +1,16 @@
+RESUMEN DE EVALUACION CLARA
+==================================================
+Modelo      : TCN_EMS_ECE15
+Ciclo       : ECE15
+Window size : 20
+
+Motor_Torque_Nm
+  RMSE             : 0.686070
+  R2               : 0.999609
+  NRMSE % del rango: 0.275671%
+
+Fuel_Cell_Output_Current_A
+  RMSE             : 0.204652
+  R2               : 0.999664
+  NRMSE % del rango: 0.331939%
+

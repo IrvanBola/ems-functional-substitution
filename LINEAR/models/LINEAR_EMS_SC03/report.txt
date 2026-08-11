@@ -1,0 +1,21 @@
+============================================================
+  REPORTE DE ENTRENAMIENTO - LINEAR_EMS_SC03
+============================================================
+
+Familia              : LINEAR
+Ciclo                : SC03
+Window size          : 20
+Train samples        : 7,014,218
+Val samples          : 1,503,046
+Test samples         : 1,503,048
+Tiempo entrenamiento : 1595.39 s
+
+Metricas en Test:
+  Motor_Torque_Nm:
+    RMSE = 1.4816
+    R2   = 0.9980
+  Fuel_Cell_Output_Current_A:
+    RMSE = 3.1541
+    R2   = 0.2706
+
+============================================================
